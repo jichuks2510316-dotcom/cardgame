@@ -1,0 +1,1 @@
+window.FIREBASE_CONFIG={apiKey:"AIzaSyBnC5jDqYKaKBCv4kFgatOLkz-wwql8msQ",authDomain:"card-game-1a1f5.firebaseapp.com",databaseURL:"https://card-game-1a1f5-default-rtdb.asia-southeast1.firebasedatabase.app",projectId:"card-game-1a1f5",storageBucket:"card-game-1a1f5.firebasestorage.app",messagingSenderId:"84357080411",appId:"1:84357080411:web:ec5ac9ac9203eb9ef3e67e"};
