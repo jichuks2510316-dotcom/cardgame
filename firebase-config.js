@@ -1,1 +1,0 @@
-window.FIREBASE_CONFIG = {apiKey:"AIzaSyCPkVXdY_pXFyyK80FPFfOgFMOWtpBhJT0",authDomain:"friendship-a6e7e.firebaseapp.com",databaseURL:"https://friendship-a6e7e-default-rtdb.asia-southeast1.firebasedatabase.app",projectId:"friendship-a6e7e",appId:"1:543167977749:web:583064d8a9d0f17313311c"};
